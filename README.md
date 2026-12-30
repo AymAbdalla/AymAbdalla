@@ -2,7 +2,7 @@
 
 **I build GTM systems, AI workflows and full-stack apps** I come from enterprise tech sales, so I know the revenue workflows I automate from the inside.
 
-GTM Engineer, Forward-Deployed Engineer, Solutions Engineer and AI-forward software engineering.
+GTM Engineer, Forward-Deployed Engineer, AI Product Engineer and AI-forward software engineering.
 
 New York metro
 
@@ -21,8 +21,6 @@ New York metro
   _TypeScript · Next.js · Supabase (Postgres) · MCP · Vercel_
 - **[account-scoring-engine](https://github.com/AymAbdalla/account-scoring-engine)**: scores 1,800 sample accounts for a made-up 60-BDR team and writes them to Salesforce on a weekday schedule, with 927 tests. Five readable rules, A-D tiers with every reason shown, territory-mismatch flags and a Needs review queue, written by a dedicated integration user that can't delete accounts, with a dashboard for each BDR and one for their manager. The same engine writes 250 sample companies to HubSpot and reads each one back. [See the dashboards](https://github.com/AymAbdalla/account-scoring-engine#dashboards).
   _Python · Salesforce REST API and CLI · HubSpot API · GitHub Actions_
-- **[spend-app](https://github.com/AymAbdalla/spend-app)**: a native iPhone spending journal that logs a purchase from the Action Button in seconds, keeps totals exact to the cent across time zones and daylight saving, and never sends data off the phone. 56 tests; v0.1.0 runs on my iPhone.
-  _Swift · SwiftUI · SwiftData · App Intents_
 - **[gtm-engine](https://github.com/AymAbdalla/gtm-engine)**: ten GTM engineering skills for AI coding agents, from ICP definition and data quality to signal scoring, plays, outreach drafts, daily plans, CRM sync and funnel review. Works on plain files and never writes to a live system. 365 tests, and 49 of 50 pressure-test cases passed.
   _Python · agent skills · GitHub Actions_
 - **[agent-skills](https://github.com/AymAbdalla/agent-skills)**: my build process as three plugins: plan, build, independent check and ship, one phase at a time. 91 tests.
